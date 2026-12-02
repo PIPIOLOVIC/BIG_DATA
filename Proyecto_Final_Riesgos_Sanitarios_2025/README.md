@@ -107,4 +107,5 @@ Los 4 archivos generados en `/Volumes/nyc_riesgos_sanitarios/datamart/exports_ta
 - **Integración territorial:** `195` códigos postales presentes en ambas fuentes (cubriendo `99.1%` de las infracciones y `99.6%` de las quejas), con correlación espacial de Pearson **$r = 0.8345$** (total 311) y **$r = 0.9018$** (`Food Poisoning`).
 
 ### Enlace al Dashboard en Tableau Public
-- **Perfil / Dashboard publicado:** *(Pendiente de agregar URL una vez publicado en Tableau Public)*
+- **Dashboard interactivo publicado:** [Riesgos Sanitarios Recurrentes en NYC (2025) — Equipo #7](https://public.tableau.com/app/profile/victor.alejandro.chavez.valadez/viz/RiesgosSanitariosRecurrentesNYC2025-Equipo7/Dashboard1)
+  - URL directa: `https://public.tableau.com/app/profile/victor.alejandro.chavez.valadez/viz/RiesgosSanitariosRecurrentesNYC2025-Equipo7/Dashboard1`
